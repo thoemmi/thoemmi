@@ -15,12 +15,12 @@ I work at [<img src=".github/assets/cloud-klabauter.png" alt="Cloud Klabauter Gm
 ### Recent GitHub activity
 
 <!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:source:803c8d52358329381c4e60669b663793183232693e16298c8c332ca1dfe7a3ad-->
-1. 🔀 Opened a pull request that was later merged — [PR #6](https://github.com/yurastegny/barttery/pull/6) in [yurastegny/barttery](https://github.com/yurastegny/barttery)
-2. ✅ A pull request was merged — [PR #5146](https://github.com/RSS-Bridge/rss-bridge/pull/5146) in [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge)
-3. 🔍 Opened a pull request that was later reviewed and merged — [PR #122](https://github.com/thoemmi/7Zip4Powershell/pull/122) in [thoemmi/7Zip4Powershell](https://github.com/thoemmi/7Zip4Powershell)
-4. 📬 Opened a pull request — [PR #504](https://github.com/kvanbiesen/bmw-cardata-ha/pull/504) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
-5. 🐛 Opened an issue — [issue #158](https://github.com/Azure/azure-service-bus-emulator-installer/issues/158) in [Azure/azure-service-bus-emulator-installer](https://github.com/Azure/azure-service-bus-emulator-installer)
+<!--RECENT_ACTIVITY:source:348091f9031a39efe861d474a562516175483ded84078a1d16f50c1c7c12b460-->
+1. 🔀 Opened a pull request that was later merged — [PR #515](https://github.com/kvanbiesen/bmw-cardata-ha/pull/515) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
+2. 🔀 Opened a pull request that was later merged — [PR #6](https://github.com/yurastegny/barttery/pull/6) in [yurastegny/barttery](https://github.com/yurastegny/barttery)
+3. ✅ A pull request was merged — [PR #5146](https://github.com/RSS-Bridge/rss-bridge/pull/5146) in [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge)
+4. 🔍 Opened a pull request that was later reviewed and merged — [PR #122](https://github.com/thoemmi/7Zip4Powershell/pull/122) in [thoemmi/7Zip4Powershell](https://github.com/thoemmi/7Zip4Powershell)
+5. 👀 Reviewed a pull request — [PR #56231](https://github.com/home-assistant/frontend/pull/56231) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
 <!--RECENT_ACTIVITY:end-->
 
 ### Elsewhere
