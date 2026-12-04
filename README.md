@@ -15,12 +15,12 @@ I work at [<img src=".github/assets/cloud-klabauter.png" alt="Cloud Klabauter Gm
 ### Recent GitHub activity
 
 <!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:source:262990fe1a1796b6a69abb9f65cbc0d67a94ab463b4cda9e82f196b7d386d283-->
-1. 🔀 Opened a pull request that was later reviewed and merged — [PR #56237](https://github.com/home-assistant/frontend/pull/56237) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-2. 🔀 Opened a pull request that was later merged — [PR #514](https://github.com/kvanbiesen/bmw-cardata-ha/pull/514) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
-3. 🔀 Opened a pull request that was later merged — [PR #515](https://github.com/kvanbiesen/bmw-cardata-ha/pull/515) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
-4. 🔀 Opened a pull request that was later merged — [PR #6](https://github.com/yurastegny/barttery/pull/6) in [yurastegny/barttery](https://github.com/yurastegny/barttery)
-5. ✅ A pull request was merged — [PR #5146](https://github.com/RSS-Bridge/rss-bridge/pull/5146) in [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge)
+<!--RECENT_ACTIVITY:source:a1d3e3d58aecd153fb9e337a9804507f66a0ef986b7cfd6a2135bd2a9e10968d-->
+1. 🔀 Opened a pull request that was later merged — [PR #56296](https://github.com/home-assistant/frontend/pull/56296) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+2. ✅ Opened a pull request that was later reviewed and merged — [PR #56237](https://github.com/home-assistant/frontend/pull/56237) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+3. 🔀 Opened a pull request that was later merged — [PR #514](https://github.com/kvanbiesen/bmw-cardata-ha/pull/514) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
+4. 🔀 Opened a pull request that was later merged — [PR #515](https://github.com/kvanbiesen/bmw-cardata-ha/pull/515) in [kvanbiesen/bmw-cardata-ha](https://github.com/kvanbiesen/bmw-cardata-ha)
+5. 🔀 Opened a pull request that was later merged — [PR #6](https://github.com/yurastegny/barttery/pull/6) in [yurastegny/barttery](https://github.com/yurastegny/barttery)
 <!--RECENT_ACTIVITY:end-->
 
 ### Elsewhere
