@@ -15,12 +15,12 @@ I work at [<img src=".github/assets/cloud-klabauter.png" alt="Cloud Klabauter Gm
 ### Recent GitHub activity
 
 <!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:source:e9b8610c2eb4053166bcbd8e8e6bf49a4b068b131e0149e03c6512510d2956d4-->
-1. 🔀 Opened a pull request that was later reviewed and merged — [PR #51560](https://github.com/home-assistant/home-assistant.io/pull/51560) in [home-assistant/home-assistant.io](https://github.com/home-assistant/home-assistant.io)
-2. ✅ Opened a pull request that was later merged — [PR #56628](https://github.com/home-assistant/frontend/pull/56628) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-3. ✅ Opened a pull request that was later merged — [PR #56624](https://github.com/home-assistant/frontend/pull/56624) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-4. 🔀 Opened a pull request that was later reviewed and merged — [PR #56450](https://github.com/home-assistant/frontend/pull/56450) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-5. ✅ Opened a pull request that was later merged — [PR #56296](https://github.com/home-assistant/frontend/pull/56296) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+<!--RECENT_ACTIVITY:source:d0a9873a279ab32e079d735f9358c98a146197466a61ee86acff7562c038504c-->
+1. 🔀 Opened a pull request that was later merged — [PR #5586](https://github.com/GitTools/GitVersion/pull/5586) in [GitTools/GitVersion](https://github.com/GitTools/GitVersion)
+2. 🔍 Opened a pull request that was later reviewed and merged — [PR #51560](https://github.com/home-assistant/home-assistant.io/pull/51560) in [home-assistant/home-assistant.io](https://github.com/home-assistant/home-assistant.io)
+3. 🔀 Opened a pull request that was later merged — [PR #56628](https://github.com/home-assistant/frontend/pull/56628) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+4. 🔀 Opened a pull request that was later merged — [PR #56624](https://github.com/home-assistant/frontend/pull/56624) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+5. 🔍 Opened a pull request that was later reviewed and merged — [PR #56450](https://github.com/home-assistant/frontend/pull/56450) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
 <!--RECENT_ACTIVITY:end-->
 
 ### Elsewhere
