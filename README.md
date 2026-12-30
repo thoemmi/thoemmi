@@ -15,12 +15,12 @@ I work at [<img src=".github/assets/cloud-klabauter.png" alt="Cloud Klabauter Gm
 ### Recent GitHub activity
 
 <!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:source:d0a9873a279ab32e079d735f9358c98a146197466a61ee86acff7562c038504c-->
-1. 🔀 Opened a pull request that was later merged — [PR #5586](https://github.com/GitTools/GitVersion/pull/5586) in [GitTools/GitVersion](https://github.com/GitTools/GitVersion)
-2. 🔍 Opened a pull request that was later reviewed and merged — [PR #51560](https://github.com/home-assistant/home-assistant.io/pull/51560) in [home-assistant/home-assistant.io](https://github.com/home-assistant/home-assistant.io)
-3. 🔀 Opened a pull request that was later merged — [PR #56628](https://github.com/home-assistant/frontend/pull/56628) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-4. 🔀 Opened a pull request that was later merged — [PR #56624](https://github.com/home-assistant/frontend/pull/56624) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
-5. 🔍 Opened a pull request that was later reviewed and merged — [PR #56450](https://github.com/home-assistant/frontend/pull/56450) in [home-assistant/frontend](https://github.com/home-assistant/frontend)
+<!--RECENT_ACTIVITY:source:9f39de1fd4c35b90e91a5e117001066ef268bc2485de5113fafde94494c765a5-->
+1. 🔀 Opened a pull request that was later merged — [PR #25](https://github.com/thoemmi/PsuCtl/pull/25) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
+2. 🔀 Opened a pull request that was later merged — [PR #24](https://github.com/thoemmi/PsuCtl/pull/24) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
+3. 🔀 Opened a pull request that was later merged — [PR #23](https://github.com/thoemmi/PsuCtl/pull/23) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
+4. 🔀 Opened a pull request that was later merged — [PR #22](https://github.com/thoemmi/PsuCtl/pull/22) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
+5. 🔀 Opened a pull request that was later merged — [PR #5586](https://github.com/GitTools/GitVersion/pull/5586) in [GitTools/GitVersion](https://github.com/GitTools/GitVersion)
 <!--RECENT_ACTIVITY:end-->
 
 ### Elsewhere
