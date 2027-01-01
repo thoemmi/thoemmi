@@ -15,12 +15,12 @@ I work at [<img src=".github/assets/cloud-klabauter.png" alt="Cloud Klabauter Gm
 ### Recent GitHub activity
 
 <!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:source:9f39de1fd4c35b90e91a5e117001066ef268bc2485de5113fafde94494c765a5-->
-1. 🔀 Opened a pull request that was later merged — [PR #25](https://github.com/thoemmi/PsuCtl/pull/25) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
-2. 🔀 Opened a pull request that was later merged — [PR #24](https://github.com/thoemmi/PsuCtl/pull/24) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
-3. 🔀 Opened a pull request that was later merged — [PR #23](https://github.com/thoemmi/PsuCtl/pull/23) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
-4. 🔀 Opened a pull request that was later merged — [PR #22](https://github.com/thoemmi/PsuCtl/pull/22) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
-5. 🔀 Opened a pull request that was later merged — [PR #5586](https://github.com/GitTools/GitVersion/pull/5586) in [GitTools/GitVersion](https://github.com/GitTools/GitVersion)
+<!--RECENT_ACTIVITY:source:f66a80128cd7105ceb40038767945f3d6eb04e190e679bbf1fcc1215c9b6b9a9-->
+1. 🔀 Opened a pull request that was later merged — [PR #515850](https://github.com/microsoft/winget-pkgs/pull/515850) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)
+2. 🔀 Opened a pull request that was later merged — [PR #27](https://github.com/thoemmi/PsuCtl/pull/27) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
+3. 🔀 Opened a pull request that was later merged — [PR #620](https://github.com/thoemmi/thomasfreudenberg.com/pull/620) in [thoemmi/thomasfreudenberg.com](https://github.com/thoemmi/thomasfreudenberg.com)
+4. ✅ A pull request was merged — [PR #615](https://github.com/thoemmi/thomasfreudenberg.com/pull/615) in [thoemmi/thomasfreudenberg.com](https://github.com/thoemmi/thomasfreudenberg.com)
+5. 🔍 Opened a pull request that was later reviewed and merged — [PR #26](https://github.com/thoemmi/PsuCtl/pull/26) in [thoemmi/PsuCtl](https://github.com/thoemmi/PsuCtl)
 <!--RECENT_ACTIVITY:end-->
 
 ### Elsewhere
